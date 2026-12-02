@@ -1,0 +1,2118 @@
+{
+  "name": "Bangladesh",
+  "slug": "bangladesh",
+  "iso2": "BD",
+  "accent": "#006A4E",
+  "capital": "Dhaka",
+  "officialName": "People's Republic of Bangladesh",
+  "tagline": "Dhaka desks of the Tarique Rahman cabinet, from the NID smart card to the NBR",
+  "population": "~173 million (2025 estimate)",
+  "departmentsOnline": 39,
+  "languages": [
+    "Bengali"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Primary education, railways, shipping, and liberation war affairs are separate ministries",
+    "The NID smart card, NBR e-TIN, and BMET are the names on the forms",
+    "Eight divisions, including Mymensingh and Rangpur, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-family-welfare",
+    "ministry-of-education",
+    "ministry-of-primary-and-mass-education",
+    "ministry-of-finance",
+    "ministry-of-home-affairs",
+    "ministry-of-foreign-affairs"
+  ],
+  "nationalFocus": "Tarique Rahman cabinet in Dhaka: the NID smart card, DGHS, the NBR e-TIN, and BMET.",
+  "geo": {
+    "levels": [
+      "Division",
+      "District",
+      "Upazila"
+    ],
+    "regions": [
+      {
+        "name": "Dhaka",
+        "districts": [
+          {
+            "name": "Dhaka",
+            "areas": [
+              "Dhaka",
+              "Gazipur"
+            ]
+          },
+          {
+            "name": "Gazipur",
+            "areas": [
+              "Gazipur",
+              "Dhaka"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chattogram",
+        "districts": [
+          {
+            "name": "Chattogram",
+            "areas": [
+              "Chattogram",
+              "Cox's Bazar"
+            ]
+          },
+          {
+            "name": "Cox's Bazar",
+            "areas": [
+              "Cox's Bazar",
+              "Chattogram"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rajshahi",
+        "districts": [
+          {
+            "name": "Rajshahi",
+            "areas": [
+              "Rajshahi",
+              "Bogura"
+            ]
+          },
+          {
+            "name": "Bogura",
+            "areas": [
+              "Bogura",
+              "Rajshahi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khulna",
+        "districts": [
+          {
+            "name": "Khulna",
+            "areas": [
+              "Khulna",
+              "Jashore"
+            ]
+          },
+          {
+            "name": "Jashore",
+            "areas": [
+              "Jashore",
+              "Khulna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Barishal",
+        "districts": [
+          {
+            "name": "Barishal",
+            "areas": [
+              "Barishal",
+              "Bhola"
+            ]
+          },
+          {
+            "name": "Bhola",
+            "areas": [
+              "Bhola",
+              "Barishal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sylhet",
+        "districts": [
+          {
+            "name": "Sylhet",
+            "areas": [
+              "Sylhet",
+              "Moulvibazar"
+            ]
+          },
+          {
+            "name": "Moulvibazar",
+            "areas": [
+              "Moulvibazar",
+              "Sylhet"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rangpur",
+        "districts": [
+          {
+            "name": "Rangpur",
+            "areas": [
+              "Rangpur",
+              "Dinajpur"
+            ]
+          },
+          {
+            "name": "Dinajpur",
+            "areas": [
+              "Dinajpur",
+              "Rangpur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mymensingh",
+        "districts": [
+          {
+            "name": "Mymensingh",
+            "areas": [
+              "Mymensingh",
+              "Jamalpur"
+            ]
+          },
+          {
+            "name": "Jamalpur",
+            "areas": [
+              "Jamalpur",
+              "Mymensingh"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. A president is head of state and the prime minister leads the cabinet, which is responsible to the Jatiya Sangsad.",
+  "executive": "Verified 2 December 2026: President Mirza Fakhrul Islam Alamgir; Prime Minister Tarique Rahman, sworn on 17 February 2026. The ministry list is the one carried on the Tarique Rahman ministry page, including Liberation War Affairs and Chittagong Hill Tracts Affairs.",
+  "repoDescription": "Bangladesh portal for Tarique Rahman's cabinet, sworn in Dhaka on 17 February 2026: the NID smart card, DGHS, and the NBR. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tarique_Rahman_ministry",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-family-welfare",
+      "name": "Ministry of Health and Family Welfare",
+      "description": "Ministry of Health and Family Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "HeartPulse",
+      "accent": "#006A4E",
+      "services": [
+        {
+          "name": "DGHS hospital ticket",
+          "description": "DGHS hospital ticket is filed with Ministry of Health and Family Welfare. Ministry of Health and Family Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Community clinic card",
+          "description": "Community clinic card is filed with Ministry of Health and Family Welfare. Ministry of Health and Family Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "EPI vaccination card",
+          "description": "EPI vaccination card is filed with Ministry of Health and Family Welfare. Ministry of Health and Family Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the DGHS hospital ticket file, so Ministry of Health and Family Welfare sends the applicant back.",
+        "Community clinic card slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for EPI vaccination card was issued without the stamp Ministry of Health and Family Welfare requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Health and Family Welfare will not open a DGHS hospital ticket file from a phone photo alone.",
+        "Keep the stamped receipt for Community clinic card with the NID smart card until Ministry of Health and Family Welfare marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DGHS hospital ticket",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for DGHS hospital ticket",
+              "body": "Ministry of Health and Family Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the DGHS hospital ticket form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the DGHS hospital ticket receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "Ministry of Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "SSC registration",
+          "description": "SSC registration is filed with Ministry of Education. Ministry of Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "College admission slip",
+          "description": "College admission slip is filed with Ministry of Education. Ministry of Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Teacher MPO query",
+          "description": "Teacher MPO query is filed with Ministry of Education. Ministry of Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the SSC registration file, so Ministry of Education sends the applicant back.",
+        "College admission slip slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher MPO query was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Education will not open a SSC registration file from a phone photo alone.",
+        "Keep the stamped receipt for College admission slip with the NID smart card until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SSC registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SSC registration",
+              "body": "Ministry of Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the SSC registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SSC registration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-primary-and-mass-education",
+      "name": "Ministry of Primary and Mass Education",
+      "description": "Ministry of Primary and Mass Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "BookOpen",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Primary school enrolment",
+          "description": "Primary school enrolment is filed with Ministry of Primary and Mass Education. Ministry of Primary and Mass Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Stipend list check",
+          "description": "Stipend list check is filed with Ministry of Primary and Mass Education. Ministry of Primary and Mass Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Mass literacy enrolment",
+          "description": "Mass literacy enrolment is filed with Ministry of Primary and Mass Education. Ministry of Primary and Mass Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Primary school enrolment file, so Ministry of Primary and Mass Education sends the applicant back.",
+        "Stipend list check slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mass literacy enrolment was issued without the stamp Ministry of Primary and Mass Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Primary and Mass Education will not open a Primary school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Stipend list check with the NID smart card until Ministry of Primary and Mass Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Primary school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Primary school enrolment",
+              "body": "Ministry of Primary and Mass Education sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Primary school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Primary school enrolment receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Ministry of Finance sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "NBR e-TIN certificate",
+          "description": "NBR e-TIN certificate is filed with Ministry of Finance. Ministry of Finance sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Income tax return receipt",
+          "description": "Income tax return receipt is filed with Ministry of Finance. Ministry of Finance sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Customs bill of entry",
+          "description": "Customs bill of entry is filed with Ministry of Finance. Ministry of Finance sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the NBR e-TIN certificate file, so Ministry of Finance sends the applicant back.",
+        "Income tax return receipt slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs bill of entry was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Finance will not open a NBR e-TIN certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Income tax return receipt with the NID smart card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NBR e-TIN certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NBR e-TIN certificate",
+              "body": "Ministry of Finance sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the NBR e-TIN certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NBR e-TIN certificate receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-home-affairs",
+      "name": "Ministry of Home Affairs",
+      "description": "Ministry of Home Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "NID smart card correction",
+          "description": "NID smart card correction is filed with Ministry of Home Affairs. Ministry of Home Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Home Affairs. Ministry of Home Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Home Affairs. Ministry of Home Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the NID smart card correction file, so Ministry of Home Affairs sends the applicant back.",
+        "Passport application slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of Home Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Home Affairs will not open a NID smart card correction file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the NID smart card until Ministry of Home Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NID smart card correction",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NID smart card correction",
+              "body": "Ministry of Home Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the NID smart card correction form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NID smart card correction receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Ministry of Foreign Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Consular attestation",
+          "description": "Consular attestation is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "MRP passport query",
+          "description": "MRP passport query is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Consular attestation file, so Ministry of Foreign Affairs sends the applicant back.",
+        "MRP passport query slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Foreign Affairs will not open a Consular attestation file from a phone photo alone.",
+        "Keep the stamped receipt for MRP passport query with the NID smart card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular attestation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular attestation",
+              "body": "Ministry of Foreign Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Consular attestation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular attestation receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-administration",
+      "name": "Ministry of Public Administration",
+      "description": "Ministry of Public Administration sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Civil service record",
+          "description": "Civil service record is filed with Ministry of Public Administration. Ministry of Public Administration sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "ACR copy request",
+          "description": "ACR copy request is filed with Ministry of Public Administration. Ministry of Public Administration sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Cadre posting query",
+          "description": "Cadre posting query is filed with Ministry of Public Administration. Ministry of Public Administration sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Civil service record file, so Ministry of Public Administration sends the applicant back.",
+        "ACR copy request slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cadre posting query was issued without the stamp Ministry of Public Administration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Public Administration will not open a Civil service record file from a phone photo alone.",
+        "Keep the stamped receipt for ACR copy request with the NID smart card until Ministry of Public Administration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Civil service record",
+              "body": "Ministry of Public Administration sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Civil service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Civil service record receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-planning",
+      "name": "Ministry of Planning",
+      "description": "Ministry of Planning sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "ADP project query",
+          "description": "ADP project query is filed with Ministry of Planning. Ministry of Planning sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BBS statistics extract",
+          "description": "BBS statistics extract is filed with Ministry of Planning. Ministry of Planning sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Planning commission note",
+          "description": "Planning commission note is filed with Ministry of Planning. Ministry of Planning sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the ADP project query file, so Ministry of Planning sends the applicant back.",
+        "BBS statistics extract slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Planning commission note was issued without the stamp Ministry of Planning requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Planning will not open a ADP project query file from a phone photo alone.",
+        "Keep the stamped receipt for BBS statistics extract with the NID smart card until Ministry of Planning marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ADP project query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ADP project query",
+              "body": "Ministry of Planning sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the ADP project query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ADP project query receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-law-justice-and-parliamentary-affairs",
+      "name": "Ministry of Law, Justice and Parliamentary Affairs",
+      "description": "Ministry of Law, Justice and Parliamentary Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Legal heir certificate guidance",
+          "description": "Legal heir certificate guidance is filed with Ministry of Law, Justice and Parliamentary Affairs. Ministry of Law, Justice and Parliamentary Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Court copy",
+          "description": "Court copy is filed with Ministry of Law, Justice and Parliamentary Affairs. Ministry of Law, Justice and Parliamentary Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Law commission note",
+          "description": "Law commission note is filed with Ministry of Law, Justice and Parliamentary Affairs. Ministry of Law, Justice and Parliamentary Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Legal heir certificate guidance file, so Ministry of Law, Justice and Parliamentary Affairs sends the applicant back.",
+        "Court copy slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Law commission note was issued without the stamp Ministry of Law, Justice and Parliamentary Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Law, Justice and Parliamentary Affairs will not open a Legal heir certificate guidance file from a phone photo alone.",
+        "Keep the stamped receipt for Court copy with the NID smart card until Ministry of Law, Justice and Parliamentary Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Legal heir certificate guidance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Legal heir certificate guidance",
+              "body": "Ministry of Law, Justice and Parliamentary Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Legal heir certificate guidance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Legal heir certificate guidance receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture",
+      "name": "Ministry of Agriculture",
+      "description": "Ministry of Agriculture sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Fertiliser card",
+          "description": "Fertiliser card is filed with Ministry of Agriculture. Ministry of Agriculture sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "DAE farmer registration",
+          "description": "DAE farmer registration is filed with Ministry of Agriculture. Ministry of Agriculture sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Crop insurance note",
+          "description": "Crop insurance note is filed with Ministry of Agriculture. Ministry of Agriculture sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Fertiliser card file, so Ministry of Agriculture sends the applicant back.",
+        "DAE farmer registration slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Crop insurance note was issued without the stamp Ministry of Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Agriculture will not open a Fertiliser card file from a phone photo alone.",
+        "Keep the stamped receipt for DAE farmer registration with the NID smart card until Ministry of Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fertiliser card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fertiliser card",
+              "body": "Ministry of Agriculture sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Fertiliser card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fertiliser card receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-fisheries-and-livestock",
+      "name": "Ministry of Fisheries and Livestock",
+      "description": "Ministry of Fisheries and Livestock sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Fish",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Fish farmer registration",
+          "description": "Fish farmer registration is filed with Ministry of Fisheries and Livestock. Ministry of Fisheries and Livestock sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Livestock vaccine card",
+          "description": "Livestock vaccine card is filed with Ministry of Fisheries and Livestock. Ministry of Fisheries and Livestock sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BLRI query",
+          "description": "BLRI query is filed with Ministry of Fisheries and Livestock. Ministry of Fisheries and Livestock sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Fish farmer registration file, so Ministry of Fisheries and Livestock sends the applicant back.",
+        "Livestock vaccine card slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for BLRI query was issued without the stamp Ministry of Fisheries and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Fisheries and Livestock will not open a Fish farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Livestock vaccine card with the NID smart card until Ministry of Fisheries and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fish farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fish farmer registration",
+              "body": "Ministry of Fisheries and Livestock sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Fish farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fish farmer registration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-food",
+      "name": "Ministry of Food",
+      "description": "Ministry of Food sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Receipt",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Food-friendly card",
+          "description": "Food-friendly card is filed with Ministry of Food. Ministry of Food sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "OMS sale slip",
+          "description": "OMS sale slip is filed with Ministry of Food. Ministry of Food sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Public food stock query",
+          "description": "Public food stock query is filed with Ministry of Food. Ministry of Food sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Food-friendly card file, so Ministry of Food sends the applicant back.",
+        "OMS sale slip slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public food stock query was issued without the stamp Ministry of Food requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Food will not open a Food-friendly card file from a phone photo alone.",
+        "Keep the stamped receipt for OMS sale slip with the NID smart card until Ministry of Food marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Food-friendly card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Food-friendly card",
+              "body": "Ministry of Food sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Food-friendly card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Food-friendly card receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-disaster-management-and-relief",
+      "name": "Ministry of Disaster Management and Relief",
+      "description": "Ministry of Disaster Management and Relief sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Relief card",
+          "description": "Relief card is filed with Ministry of Disaster Management and Relief. Ministry of Disaster Management and Relief sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Flood shelter list",
+          "description": "Flood shelter list is filed with Ministry of Disaster Management and Relief. Ministry of Disaster Management and Relief sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "GR rice allocation query",
+          "description": "GR rice allocation query is filed with Ministry of Disaster Management and Relief. Ministry of Disaster Management and Relief sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Relief card file, so Ministry of Disaster Management and Relief sends the applicant back.",
+        "Flood shelter list slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for GR rice allocation query was issued without the stamp Ministry of Disaster Management and Relief requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Disaster Management and Relief will not open a Relief card file from a phone photo alone.",
+        "Keep the stamped receipt for Flood shelter list with the NID smart card until Ministry of Disaster Management and Relief marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Relief card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Relief card",
+              "body": "Ministry of Disaster Management and Relief sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Relief card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Relief card receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-forest-and-climate-change",
+      "name": "Ministry of Environment, Forest and Climate Change",
+      "description": "Ministry of Environment, Forest and Climate Change sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Trees",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Environmental clearance",
+          "description": "Environmental clearance is filed with Ministry of Environment, Forest and Climate Change. Ministry of Environment, Forest and Climate Change sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Forest pass",
+          "description": "Forest pass is filed with Ministry of Environment, Forest and Climate Change. Ministry of Environment, Forest and Climate Change sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Brick kiln licence",
+          "description": "Brick kiln licence is filed with Ministry of Environment, Forest and Climate Change. Ministry of Environment, Forest and Climate Change sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Environmental clearance file, so Ministry of Environment, Forest and Climate Change sends the applicant back.",
+        "Forest pass slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Brick kiln licence was issued without the stamp Ministry of Environment, Forest and Climate Change requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Environment, Forest and Climate Change will not open a Environmental clearance file from a phone photo alone.",
+        "Keep the stamped receipt for Forest pass with the NID smart card until Ministry of Environment, Forest and Climate Change marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental clearance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental clearance",
+              "body": "Ministry of Environment, Forest and Climate Change sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Environmental clearance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental clearance receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-land",
+      "name": "Ministry of Land",
+      "description": "Ministry of Land sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Mutation case",
+          "description": "Mutation case is filed with Ministry of Land. Ministry of Land sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Khatian extract",
+          "description": "Khatian extract is filed with Ministry of Land. Ministry of Land sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Land development tax",
+          "description": "Land development tax is filed with Ministry of Land. Ministry of Land sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Mutation case file, so Ministry of Land sends the applicant back.",
+        "Khatian extract slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Land development tax was issued without the stamp Ministry of Land requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Land will not open a Mutation case file from a phone photo alone.",
+        "Keep the stamped receipt for Khatian extract with the NID smart card until Ministry of Land marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mutation case",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Mutation case",
+              "body": "Ministry of Land sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Mutation case form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Mutation case receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-and-public-works",
+      "name": "Ministry of Housing and Public Works",
+      "description": "Ministry of Housing and Public Works sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "RAJUK plan approval",
+          "description": "RAJUK plan approval is filed with Ministry of Housing and Public Works. Ministry of Housing and Public Works sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "PWD building file",
+          "description": "PWD building file is filed with Ministry of Housing and Public Works. Ministry of Housing and Public Works sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Government quarter application",
+          "description": "Government quarter application is filed with Ministry of Housing and Public Works. Ministry of Housing and Public Works sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the RAJUK plan approval file, so Ministry of Housing and Public Works sends the applicant back.",
+        "PWD building file slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Government quarter application was issued without the stamp Ministry of Housing and Public Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Housing and Public Works will not open a RAJUK plan approval file from a phone photo alone.",
+        "Keep the stamped receipt for PWD building file with the NID smart card until Ministry of Housing and Public Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File RAJUK plan approval",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for RAJUK plan approval",
+              "body": "Ministry of Housing and Public Works sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the RAJUK plan approval form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the RAJUK plan approval receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-road-transport-and-bridges",
+      "name": "Ministry of Road Transport and Bridges",
+      "description": "Ministry of Road Transport and Bridges sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Bus",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "BRTA driving licence",
+          "description": "BRTA driving licence is filed with Ministry of Road Transport and Bridges. Ministry of Road Transport and Bridges sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Vehicle fitness certificate",
+          "description": "Vehicle fitness certificate is filed with Ministry of Road Transport and Bridges. Ministry of Road Transport and Bridges sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Bridge toll dispute",
+          "description": "Bridge toll dispute is filed with Ministry of Road Transport and Bridges. Ministry of Road Transport and Bridges sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the BRTA driving licence file, so Ministry of Road Transport and Bridges sends the applicant back.",
+        "Vehicle fitness certificate slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Bridge toll dispute was issued without the stamp Ministry of Road Transport and Bridges requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Road Transport and Bridges will not open a BRTA driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Vehicle fitness certificate with the NID smart card until Ministry of Road Transport and Bridges marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BRTA driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BRTA driving licence",
+              "body": "Ministry of Road Transport and Bridges sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the BRTA driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BRTA driving licence receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-railways",
+      "name": "Ministry of Railways",
+      "description": "Ministry of Railways sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Train",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Bangladesh Railway ticket claim",
+          "description": "Bangladesh Railway ticket claim is filed with Ministry of Railways. Ministry of Railways sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Season ticket",
+          "description": "Season ticket is filed with Ministry of Railways. Ministry of Railways sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Level-crossing complaint",
+          "description": "Level-crossing complaint is filed with Ministry of Railways. Ministry of Railways sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Bangladesh Railway ticket claim file, so Ministry of Railways sends the applicant back.",
+        "Season ticket slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Level-crossing complaint was issued without the stamp Ministry of Railways requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Railways will not open a Bangladesh Railway ticket claim file from a phone photo alone.",
+        "Keep the stamped receipt for Season ticket with the NID smart card until Ministry of Railways marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bangladesh Railway ticket claim",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bangladesh Railway ticket claim",
+              "body": "Ministry of Railways sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Bangladesh Railway ticket claim form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bangladesh Railway ticket claim receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-shipping",
+      "name": "Ministry of Shipping",
+      "description": "Ministry of Shipping sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Ship",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "BIWTA route permit",
+          "description": "BIWTA route permit is filed with Ministry of Shipping. Ministry of Shipping sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Seafarer continuous discharge certificate",
+          "description": "Seafarer continuous discharge certificate is filed with Ministry of Shipping. Ministry of Shipping sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Port pass",
+          "description": "Port pass is filed with Ministry of Shipping. Ministry of Shipping sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the BIWTA route permit file, so Ministry of Shipping sends the applicant back.",
+        "Seafarer continuous discharge certificate slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Port pass was issued without the stamp Ministry of Shipping requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Shipping will not open a BIWTA route permit file from a phone photo alone.",
+        "Keep the stamped receipt for Seafarer continuous discharge certificate with the NID smart card until Ministry of Shipping marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BIWTA route permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BIWTA route permit",
+              "body": "Ministry of Shipping sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the BIWTA route permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BIWTA route permit receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-civil-aviation-and-tourism",
+      "name": "Ministry of Civil Aviation and Tourism",
+      "description": "Ministry of Civil Aviation and Tourism sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "CAAB licence query",
+          "description": "CAAB licence query is filed with Ministry of Civil Aviation and Tourism. Ministry of Civil Aviation and Tourism sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is filed with Ministry of Civil Aviation and Tourism. Ministry of Civil Aviation and Tourism sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Tour operator licence",
+          "description": "Tour operator licence is filed with Ministry of Civil Aviation and Tourism. Ministry of Civil Aviation and Tourism sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the CAAB licence query file, so Ministry of Civil Aviation and Tourism sends the applicant back.",
+        "Hotel classification slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tour operator licence was issued without the stamp Ministry of Civil Aviation and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Civil Aviation and Tourism will not open a CAAB licence query file from a phone photo alone.",
+        "Keep the stamped receipt for Hotel classification with the NID smart card until Ministry of Civil Aviation and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CAAB licence query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CAAB licence query",
+              "body": "Ministry of Civil Aviation and Tourism sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the CAAB licence query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CAAB licence query receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-power-energy-and-mineral-resources",
+      "name": "Ministry of Power, Energy and Mineral Resources",
+      "description": "Ministry of Power, Energy and Mineral Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "DESCO or DPDC account",
+          "description": "DESCO or DPDC account is filed with Ministry of Power, Energy and Mineral Resources. Ministry of Power, Energy and Mineral Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Gas connection",
+          "description": "Gas connection is filed with Ministry of Power, Energy and Mineral Resources. Ministry of Power, Energy and Mineral Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Petrobangla query",
+          "description": "Petrobangla query is filed with Ministry of Power, Energy and Mineral Resources. Ministry of Power, Energy and Mineral Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the DESCO or DPDC account file, so Ministry of Power, Energy and Mineral Resources sends the applicant back.",
+        "Gas connection slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Petrobangla query was issued without the stamp Ministry of Power, Energy and Mineral Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Power, Energy and Mineral Resources will not open a DESCO or DPDC account file from a phone photo alone.",
+        "Keep the stamped receipt for Gas connection with the NID smart card until Ministry of Power, Energy and Mineral Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DESCO or DPDC account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for DESCO or DPDC account",
+              "body": "Ministry of Power, Energy and Mineral Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the DESCO or DPDC account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the DESCO or DPDC account receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-posts-telecommunications-and-information-technology",
+      "name": "Ministry of Posts, Telecommunications and Information Technology",
+      "description": "Ministry of Posts, Telecommunications and Information Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "SIM biometric re-registration",
+          "description": "SIM biometric re-registration is filed with Ministry of Posts, Telecommunications and Information Technology. Ministry of Posts, Telecommunications and Information Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BTRC complaint",
+          "description": "BTRC complaint is filed with Ministry of Posts, Telecommunications and Information Technology. Ministry of Posts, Telecommunications and Information Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Post office savings",
+          "description": "Post office savings is filed with Ministry of Posts, Telecommunications and Information Technology. Ministry of Posts, Telecommunications and Information Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the SIM biometric re-registration file, so Ministry of Posts, Telecommunications and Information Technology sends the applicant back.",
+        "BTRC complaint slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Post office savings was issued without the stamp Ministry of Posts, Telecommunications and Information Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Posts, Telecommunications and Information Technology will not open a SIM biometric re-registration file from a phone photo alone.",
+        "Keep the stamped receipt for BTRC complaint with the NID smart card until Ministry of Posts, Telecommunications and Information Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM biometric re-registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SIM biometric re-registration",
+              "body": "Ministry of Posts, Telecommunications and Information Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the SIM biometric re-registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SIM biometric re-registration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce",
+      "name": "Ministry of Commerce",
+      "description": "Ministry of Commerce sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Trade licence",
+          "description": "Trade licence is filed with Ministry of Commerce. Ministry of Commerce sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "IRC import registration",
+          "description": "IRC import registration is filed with Ministry of Commerce. Ministry of Commerce sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Export registration certificate",
+          "description": "Export registration certificate is filed with Ministry of Commerce. Ministry of Commerce sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Trade licence file, so Ministry of Commerce sends the applicant back.",
+        "IRC import registration slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Export registration certificate was issued without the stamp Ministry of Commerce requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Commerce will not open a Trade licence file from a phone photo alone.",
+        "Keep the stamped receipt for IRC import registration with the NID smart card until Ministry of Commerce marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Trade licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Trade licence",
+              "body": "Ministry of Commerce sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Trade licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Trade licence receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industries",
+      "name": "Ministry of Industries",
+      "description": "Ministry of Industries sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Factory licence",
+          "description": "Factory licence is filed with Ministry of Industries. Ministry of Industries sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BSCIC plot",
+          "description": "BSCIC plot is filed with Ministry of Industries. Ministry of Industries sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Industrial IRC pointer",
+          "description": "Industrial IRC pointer is filed with Ministry of Industries. Ministry of Industries sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Factory licence file, so Ministry of Industries sends the applicant back.",
+        "BSCIC plot slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Industrial IRC pointer was issued without the stamp Ministry of Industries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Industries will not open a Factory licence file from a phone photo alone.",
+        "Keep the stamped receipt for BSCIC plot with the NID smart card until Ministry of Industries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Factory licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Factory licence",
+              "body": "Ministry of Industries sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Factory licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Factory licence receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-textiles-and-jute",
+      "name": "Ministry of Textiles and Jute",
+      "description": "Ministry of Textiles and Jute sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Jute mill file",
+          "description": "Jute mill file is filed with Ministry of Textiles and Jute. Ministry of Textiles and Jute sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Textile bond licence",
+          "description": "Textile bond licence is filed with Ministry of Textiles and Jute. Ministry of Textiles and Jute sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Handloom registration",
+          "description": "Handloom registration is filed with Ministry of Textiles and Jute. Ministry of Textiles and Jute sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Jute mill file file, so Ministry of Textiles and Jute sends the applicant back.",
+        "Textile bond licence slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Handloom registration was issued without the stamp Ministry of Textiles and Jute requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Textiles and Jute will not open a Jute mill file file from a phone photo alone.",
+        "Keep the stamped receipt for Textile bond licence with the NID smart card until Ministry of Textiles and Jute marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Jute mill file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Jute mill file",
+              "body": "Ministry of Textiles and Jute sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Jute mill file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Jute mill file receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-employment",
+      "name": "Ministry of Labour and Employment",
+      "description": "Ministry of Labour and Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Labour inspection complaint",
+          "description": "Labour inspection complaint is filed with Ministry of Labour and Employment. Ministry of Labour and Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Factory workers' welfare file",
+          "description": "Factory workers' welfare file is filed with Ministry of Labour and Employment. Ministry of Labour and Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Employment injury claim",
+          "description": "Employment injury claim is filed with Ministry of Labour and Employment. Ministry of Labour and Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Labour inspection complaint file, so Ministry of Labour and Employment sends the applicant back.",
+        "Factory workers' welfare file slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Employment injury claim was issued without the stamp Ministry of Labour and Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Labour and Employment will not open a Labour inspection complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Factory workers' welfare file with the NID smart card until Ministry of Labour and Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Labour inspection complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Labour inspection complaint",
+              "body": "Ministry of Labour and Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Labour inspection complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Labour inspection complaint receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-expatriates-welfare-and-overseas-employment",
+      "name": "Ministry of Expatriates' Welfare and Overseas Employment",
+      "description": "Ministry of Expatriates' Welfare and Overseas Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "BMET fingerprint clearance",
+          "description": "BMET fingerprint clearance is filed with Ministry of Expatriates' Welfare and Overseas Employment. Ministry of Expatriates' Welfare and Overseas Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Probashi welfare claim",
+          "description": "Probashi welfare claim is filed with Ministry of Expatriates' Welfare and Overseas Employment. Ministry of Expatriates' Welfare and Overseas Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Recruiting-agent complaint",
+          "description": "Recruiting-agent complaint is filed with Ministry of Expatriates' Welfare and Overseas Employment. Ministry of Expatriates' Welfare and Overseas Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the BMET fingerprint clearance file, so Ministry of Expatriates' Welfare and Overseas Employment sends the applicant back.",
+        "Probashi welfare claim slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Recruiting-agent complaint was issued without the stamp Ministry of Expatriates' Welfare and Overseas Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Expatriates' Welfare and Overseas Employment will not open a BMET fingerprint clearance file from a phone photo alone.",
+        "Keep the stamped receipt for Probashi welfare claim with the NID smart card until Ministry of Expatriates' Welfare and Overseas Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BMET fingerprint clearance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BMET fingerprint clearance",
+              "body": "Ministry of Expatriates' Welfare and Overseas Employment sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the BMET fingerprint clearance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BMET fingerprint clearance receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-welfare",
+      "name": "Ministry of Social Welfare",
+      "description": "Ministry of Social Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Disability allowance",
+          "description": "Disability allowance is filed with Ministry of Social Welfare. Ministry of Social Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Old-age allowance",
+          "description": "Old-age allowance is filed with Ministry of Social Welfare. Ministry of Social Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Capitation grant",
+          "description": "Capitation grant is filed with Ministry of Social Welfare. Ministry of Social Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Disability allowance file, so Ministry of Social Welfare sends the applicant back.",
+        "Old-age allowance slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Capitation grant was issued without the stamp Ministry of Social Welfare requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Social Welfare will not open a Disability allowance file from a phone photo alone.",
+        "Keep the stamped receipt for Old-age allowance with the NID smart card until Ministry of Social Welfare marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disability allowance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disability allowance",
+              "body": "Ministry of Social Welfare sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Disability allowance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disability allowance receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-women-and-children-affairs",
+      "name": "Ministry of Women and Children Affairs",
+      "description": "Ministry of Women and Children Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "One-stop crisis centre referral",
+          "description": "One-stop crisis centre referral is filed with Ministry of Women and Children Affairs. Ministry of Women and Children Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Women's stipend file",
+          "description": "Women's stipend file is filed with Ministry of Women and Children Affairs. Ministry of Women and Children Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Day-care registration",
+          "description": "Day-care registration is filed with Ministry of Women and Children Affairs. Ministry of Women and Children Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the One-stop crisis centre referral file, so Ministry of Women and Children Affairs sends the applicant back.",
+        "Women's stipend file slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Day-care registration was issued without the stamp Ministry of Women and Children Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Women and Children Affairs will not open a One-stop crisis centre referral file from a phone photo alone.",
+        "Keep the stamped receipt for Women's stipend file with the NID smart card until Ministry of Women and Children Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File One-stop crisis centre referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for One-stop crisis centre referral",
+              "body": "Ministry of Women and Children Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the One-stop crisis centre referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the One-stop crisis centre referral receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-sports",
+      "name": "Ministry of Youth and Sports",
+      "description": "Ministry of Youth and Sports sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Youth training enrolment",
+          "description": "Youth training enrolment is filed with Ministry of Youth and Sports. Ministry of Youth and Sports sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BKSP query",
+          "description": "BKSP query is filed with Ministry of Youth and Sports. Ministry of Youth and Sports sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth and Sports. Ministry of Youth and Sports sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Youth training enrolment file, so Ministry of Youth and Sports sends the applicant back.",
+        "BKSP query slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Federation recognition was issued without the stamp Ministry of Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Youth and Sports will not open a Youth training enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for BKSP query with the NID smart card until Ministry of Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth training enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth training enrolment",
+              "body": "Ministry of Youth and Sports sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Youth training enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth training enrolment receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-cultural-affairs",
+      "name": "Ministry of Cultural Affairs",
+      "description": "Ministry of Cultural Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Shilpakala grant",
+          "description": "Shilpakala grant is filed with Ministry of Cultural Affairs. Ministry of Cultural Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Heritage site permit",
+          "description": "Heritage site permit is filed with Ministry of Cultural Affairs. Ministry of Cultural Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Cultural event clearance",
+          "description": "Cultural event clearance is filed with Ministry of Cultural Affairs. Ministry of Cultural Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Shilpakala grant file, so Ministry of Cultural Affairs sends the applicant back.",
+        "Heritage site permit slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cultural event clearance was issued without the stamp Ministry of Cultural Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Cultural Affairs will not open a Shilpakala grant file from a phone photo alone.",
+        "Keep the stamped receipt for Heritage site permit with the NID smart card until Ministry of Cultural Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Shilpakala grant",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Shilpakala grant",
+              "body": "Ministry of Cultural Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Shilpakala grant form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Shilpakala grant receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-religious-affairs",
+      "name": "Ministry of Religious Affairs",
+      "description": "Ministry of Religious Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Hajj registration",
+          "description": "Hajj registration is filed with Ministry of Religious Affairs. Ministry of Religious Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Waqf estate extract",
+          "description": "Waqf estate extract is filed with Ministry of Religious Affairs. Ministry of Religious Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Imam training note",
+          "description": "Imam training note is filed with Ministry of Religious Affairs. Ministry of Religious Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Hajj registration file, so Ministry of Religious Affairs sends the applicant back.",
+        "Waqf estate extract slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Imam training note was issued without the stamp Ministry of Religious Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Religious Affairs will not open a Hajj registration file from a phone photo alone.",
+        "Keep the stamped receipt for Waqf estate extract with the NID smart card until Ministry of Religious Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hajj registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hajj registration",
+              "body": "Ministry of Religious Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Hajj registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hajj registration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-liberation-war-affairs",
+      "name": "Ministry of Liberation War Affairs",
+      "description": "Ministry of Liberation War Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Freedom fighter gazette check",
+          "description": "Freedom fighter gazette check is filed with Ministry of Liberation War Affairs. Ministry of Liberation War Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Allowance file",
+          "description": "Allowance file is filed with Ministry of Liberation War Affairs. Ministry of Liberation War Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Heir certificate for a gazette name",
+          "description": "Heir certificate for a gazette name is filed with Ministry of Liberation War Affairs. Ministry of Liberation War Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Freedom fighter gazette check file, so Ministry of Liberation War Affairs sends the applicant back.",
+        "Allowance file slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Heir certificate for a gazette name was issued without the stamp Ministry of Liberation War Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Liberation War Affairs will not open a Freedom fighter gazette check file from a phone photo alone.",
+        "Keep the stamped receipt for Allowance file with the NID smart card until Ministry of Liberation War Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Freedom fighter gazette check",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Freedom fighter gazette check",
+              "body": "Ministry of Liberation War Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Freedom fighter gazette check form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Freedom fighter gazette check receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-chittagong-hill-tracts-affairs",
+      "name": "Ministry of Chittagong Hill Tracts Affairs",
+      "description": "Ministry of Chittagong Hill Tracts Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Mountain",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "CHT land dispute note",
+          "description": "CHT land dispute note is filed with Ministry of Chittagong Hill Tracts Affairs. Ministry of Chittagong Hill Tracts Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Hill district certificate",
+          "description": "Hill district certificate is filed with Ministry of Chittagong Hill Tracts Affairs. Ministry of Chittagong Hill Tracts Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Regional council referral",
+          "description": "Regional council referral is filed with Ministry of Chittagong Hill Tracts Affairs. Ministry of Chittagong Hill Tracts Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the CHT land dispute note file, so Ministry of Chittagong Hill Tracts Affairs sends the applicant back.",
+        "Hill district certificate slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Regional council referral was issued without the stamp Ministry of Chittagong Hill Tracts Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Chittagong Hill Tracts Affairs will not open a CHT land dispute note file from a phone photo alone.",
+        "Keep the stamped receipt for Hill district certificate with the NID smart card until Ministry of Chittagong Hill Tracts Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CHT land dispute note",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CHT land dispute note",
+              "body": "Ministry of Chittagong Hill Tracts Affairs sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the CHT land dispute note form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CHT land dispute note receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-local-government-rural-development-and-co-operatives",
+      "name": "Ministry of Local Government, Rural Development and Co-operatives",
+      "description": "Ministry of Local Government, Rural Development and Co-operatives sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Birth registration",
+          "description": "Birth registration is filed with Ministry of Local Government, Rural Development and Co-operatives. Ministry of Local Government, Rural Development and Co-operatives sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Union parishad certificate",
+          "description": "Union parishad certificate is filed with Ministry of Local Government, Rural Development and Co-operatives. Ministry of Local Government, Rural Development and Co-operatives sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Co-operative society registration",
+          "description": "Co-operative society registration is filed with Ministry of Local Government, Rural Development and Co-operatives. Ministry of Local Government, Rural Development and Co-operatives sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Birth registration file, so Ministry of Local Government, Rural Development and Co-operatives sends the applicant back.",
+        "Union parishad certificate slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Co-operative society registration was issued without the stamp Ministry of Local Government, Rural Development and Co-operatives requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Local Government, Rural Development and Co-operatives will not open a Birth registration file from a phone photo alone.",
+        "Keep the stamped receipt for Union parishad certificate with the NID smart card until Ministry of Local Government, Rural Development and Co-operatives marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Birth registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Birth registration",
+              "body": "Ministry of Local Government, Rural Development and Co-operatives sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Birth registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Birth registration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-resources",
+      "name": "Ministry of Water Resources",
+      "description": "Ministry of Water Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Anchor",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "BWDB embankment report",
+          "description": "BWDB embankment report is filed with Ministry of Water Resources. Ministry of Water Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Irrigation scheme query",
+          "description": "Irrigation scheme query is filed with Ministry of Water Resources. Ministry of Water Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Haor project note",
+          "description": "Haor project note is filed with Ministry of Water Resources. Ministry of Water Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the BWDB embankment report file, so Ministry of Water Resources sends the applicant back.",
+        "Irrigation scheme query slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Haor project note was issued without the stamp Ministry of Water Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Water Resources will not open a BWDB embankment report file from a phone photo alone.",
+        "Keep the stamped receipt for Irrigation scheme query with the NID smart card until Ministry of Water Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BWDB embankment report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BWDB embankment report",
+              "body": "Ministry of Water Resources sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the BWDB embankment report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BWDB embankment report receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information-and-broadcasting",
+      "name": "Ministry of Information and Broadcasting",
+      "description": "Ministry of Information and Broadcasting sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Newspaper declaration",
+          "description": "Newspaper declaration is filed with Ministry of Information and Broadcasting. Ministry of Information and Broadcasting sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Community radio licence",
+          "description": "Community radio licence is filed with Ministry of Information and Broadcasting. Ministry of Information and Broadcasting sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Broadcast complaint",
+          "description": "Broadcast complaint is filed with Ministry of Information and Broadcasting. Ministry of Information and Broadcasting sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Newspaper declaration file, so Ministry of Information and Broadcasting sends the applicant back.",
+        "Community radio licence slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Broadcast complaint was issued without the stamp Ministry of Information and Broadcasting requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Information and Broadcasting will not open a Newspaper declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Community radio licence with the NID smart card until Ministry of Information and Broadcasting marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Newspaper declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Newspaper declaration",
+              "body": "Ministry of Information and Broadcasting sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Newspaper declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Newspaper declaration receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-science-and-technology",
+      "name": "Ministry of Science and Technology",
+      "description": "Ministry of Science and Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "NST fellowship",
+          "description": "NST fellowship is filed with Ministry of Science and Technology. Ministry of Science and Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "BCSIR test report",
+          "description": "BCSIR test report is filed with Ministry of Science and Technology. Ministry of Science and Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Nuclear regulatory query",
+          "description": "Nuclear regulatory query is filed with Ministry of Science and Technology. Ministry of Science and Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the NST fellowship file, so Ministry of Science and Technology sends the applicant back.",
+        "BCSIR test report slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nuclear regulatory query was issued without the stamp Ministry of Science and Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Science and Technology will not open a NST fellowship file from a phone photo alone.",
+        "Keep the stamped receipt for BCSIR test report with the NID smart card until Ministry of Science and Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NST fellowship",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NST fellowship",
+              "body": "Ministry of Science and Technology sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the NST fellowship form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NST fellowship receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Ministry of Defence sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Armed forces service record",
+          "description": "Armed forces service record is filed with Ministry of Defence. Ministry of Defence sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Cantonment board query",
+          "description": "Cantonment board query is filed with Ministry of Defence. Ministry of Defence sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Ministry of Defence sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The NID smart card spelling does not match the Armed forces service record file, so Ministry of Defence sends the applicant back.",
+        "Cantonment board query slots in Dhaka fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Defence clearance was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID smart card. Ministry of Defence will not open a Armed forces service record file from a phone photo alone.",
+        "Keep the stamped receipt for Cantonment board query with the NID smart card until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Armed forces service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Armed forces service record",
+              "body": "Ministry of Defence sits in the Tarique Rahman cabinet. This desk is in the Tarique Rahman cabinet sworn in Dhaka on 17 February 2026. The NID smart card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID smart card to the form",
+              "body": "The name and number on the NID smart card must match the Armed forces service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Armed forces service record receipt before you leave Dhaka. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
